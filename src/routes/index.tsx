@@ -2,7 +2,8 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState, type FormEvent } from "react";
 
 import uploadApp from "../assets/photo-upload-app.webp";
-import photo from "../assets/tracy.webp";
+const photo =
+  "https://vibe.filesafe.space/1796395926872753334/attachments/a98758e8-0447-4506-8cb8-578e348d45fc.webp";
 import "../coach.css";
 
 /* The contact form posts here: GHL workflow "07 - GHL Coach Contact Form". */
