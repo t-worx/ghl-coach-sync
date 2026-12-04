@@ -605,3 +605,59 @@
 .gc .gc-nav-cta {
   white-space: nowrap;
 }
+
+/* recent work */
+.gc-work {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 2rem 3rem;
+  align-items: start;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 2rem;
+}
+.gc-work .gc-shot {
+  margin-bottom: 1.2rem;
+}
+.gc-stats {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.gc-stats li {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--lime);
+  border-radius: 14px;
+  padding: 1rem 1.1rem;
+  display: grid;
+  gap: 0.1rem;
+}
+.gc-stats b {
+  font-family: var(--display);
+  font-size: 1.7rem;
+  line-height: 1.1;
+  color: var(--purple);
+}
+.gc-stats span {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+@media (max-width: 860px) {
+  .gc-work {
+    grid-template-columns: 1fr;
+    padding: 1.2rem;
+  }
+}
+.gc-stats b {
+  white-space: nowrap;
+}
+@media (max-width: 420px) {
+  .gc-stats b {
+    font-size: 1.35rem;
+  }
+}

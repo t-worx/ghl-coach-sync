@@ -230,48 +230,62 @@ function Home() {
         </section>
 
         <section className="gc-section" id="work">
-          <div className="gc-wrap gc-narrow">
+          <div className="gc-wrap">
             <p className="gc-label">Recent work</p>
             <h2>A cleaning company stopped chasing customers for photos</h2>
-            <figure className="gc-shot">
-              <img
-                src={uploadApp}
-                width={1078}
-                height={716}
-                loading="lazy"
-                alt="The photo upload page: the customer picks a service area, then takes or uploads photos"
-              />
-              <figcaption>
-                The photo upload page customers see after they request an estimate.
-              </figcaption>
-            </figure>
-            <div className="gc-case">
+            <div className="gc-work">
               <div>
-                <h3>Before</h3>
-                <p>
-                  To give an accurate estimate, the owner had to talk to each customer, get them to
-                  text or email photos of what needed cleaning, then gather the photos and upload
-                  them into Housecall Pro by hand.
-                </p>
+                <figure className="gc-shot">
+                  <img
+                    src={uploadApp}
+                    width={1078}
+                    height={716}
+                    loading="lazy"
+                    alt="The photo upload page: the customer picks a service area, then takes or uploads photos"
+                  />
+                  <figcaption>
+                    The photo upload page customers see after they request an estimate.
+                  </figcaption>
+                </figure>
+                <ul className="gc-stats">
+                  <li>
+                    <b>~45 min</b>
+                    <span>saved per new customer</span>
+                  </li>
+                  <li>
+                    <b>15 min</b>
+                    <span>to provide an estimate</span>
+                  </li>
+                </ul>
               </div>
-              <div>
-                <h3>What I built</h3>
-                <p>
-                  After a prospect fills in the request form, they go straight to a photo upload
-                  page, which takes a couple of minutes. The owner gets an AI summary of the photos
-                  with the details from the form, and the photos are added to the customer&apos;s
-                  record in Housecall Pro.
-                </p>
-              </div>
-              <div>
-                <h3>What changed</h3>
-                <p>
-                  The owner no longer has to chase down photos before being able to provide an
-                  estimate. Getting a lead, sending an estimate and closing the job takes less
-                  back-and-forth. The Photo Upload app saves ~45 minutes per new customer, and
-                  reduces the amount of time it takes to provide an estimate down to only 15
-                  minutes.
-                </p>
+              <div className="gc-case">
+                <div>
+                  <h3>Before</h3>
+                  <p>
+                    To give an accurate estimate, the owner had to talk to each customer, get them
+                    to text or email photos of what needed cleaning, then gather the photos and
+                    upload them into Housecall Pro by hand.
+                  </p>
+                </div>
+                <div>
+                  <h3>What I built</h3>
+                  <p>
+                    After a prospect fills in the request form, they go straight to a photo upload
+                    page, which takes a couple of minutes. The owner gets an AI summary of the
+                    photos with the details from the form, and the photos are added to the
+                    customer&apos;s record in Housecall Pro.
+                  </p>
+                </div>
+                <div>
+                  <h3>What changed</h3>
+                  <p>
+                    The owner no longer has to chase down photos before being able to provide an
+                    estimate. Getting a lead, sending an estimate and closing the job takes less
+                    back-and-forth. The Photo Upload app saves ~45 minutes per new customer, and
+                    reduces the amount of time it takes to provide an estimate down to only 15
+                    minutes.
+                  </p>
+                </div>
               </div>
             </div>
           </div>
@@ -314,8 +328,8 @@ function Home() {
             <p className="gc-label">Work with me</p>
             <h2>Tell me what you need</h2>
             <p className="gc-body">
-              I read every message myself and reply personally. I take on a limited number of
-              builds each month, so the sooner you get in touch, the sooner I can fit you in.
+              I read every message myself and reply personally. I take on a limited number of builds
+              each month, so the sooner you get in touch, the sooner I can fit you in.
             </p>
 
             {status === "sent" ? (
@@ -371,7 +385,14 @@ function Home() {
 
       <footer className="gc-footer">
         <div className="gc-wrap">
-          <img className="gc-footer-logo" src={logo} width={3345} height={501} loading="lazy" alt="The GHL Coach" />
+          <img
+            className="gc-footer-logo"
+            src={logo}
+            width={3345}
+            height={501}
+            loading="lazy"
+            alt="The GHL Coach"
+          />
           <p>
             The GHL Coach is an independent business run by Tracy. It is not owned or operated by
             HighLevel. I&apos;m a HighLevel affiliate and earn a commission if you sign up through
