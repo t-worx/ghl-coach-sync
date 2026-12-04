@@ -3,8 +3,7 @@ import { useState, type FormEvent } from "react";
 
 import logo from "../assets/ghl-coach-logo.svg";
 import uploadApp from "../assets/photo-upload-app.webp";
-const photo =
-  "https://vibe.filesafe.space/1796395926872753334/attachments/a98758e8-0447-4506-8cb8-578e348d45fc.webp";
+import photo from "../assets/tracy-coach.webp";
 import "../coach.css";
 
 /* The contact form posts here: GHL workflow "07 - GHL Coach Contact Form". */
@@ -125,7 +124,7 @@ function Home() {
         <section className="gc-hero">
           <div className="gc-wrap gc-hero-grid">
             <div className="gc-hero-photo">
-              <img src={photo} width={1200} height={1214} alt="Tracy, The GHL Coach" />
+              <img src={photo} width={1232} height={1182} alt="Tracy, The GHL Coach" />
             </div>
             <div className="gc-hero-copy">
               <p className="gc-eyebrow">HighLevel Certified Admin · 8+ years on the platform</p>
