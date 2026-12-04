@@ -311,8 +311,8 @@ function Home() {
             <p className="gc-label">Work with me</p>
             <h2>Tell me what you need</h2>
             <p className="gc-body">
-              I read every message myself and reply personally. I take on a limited number of
-              builds each month, so the sooner you get in touch, the sooner I can fit you in.
+              I read every message myself and reply personally. I take on a limited number of builds
+              each month, so the sooner you get in touch, the sooner I can fit you in.
             </p>
 
             {status === "sent" ? (
@@ -368,7 +368,14 @@ function Home() {
 
       <footer className="gc-footer">
         <div className="gc-wrap">
-          <img className="gc-footer-logo" src={logo} width={3345} height={501} loading="lazy" alt="The GHL Coach" />
+          <img
+            className="gc-footer-logo"
+            src={logo}
+            width={3345}
+            height={501}
+            loading="lazy"
+            alt="The GHL Coach"
+          />
           <p>
             The GHL Coach is an independent business run by Tracy. It is not owned or operated by
             HighLevel. I&apos;m a HighLevel affiliate and earn a commission if you sign up through
