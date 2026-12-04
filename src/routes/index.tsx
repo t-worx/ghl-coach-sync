@@ -55,9 +55,18 @@ const SERVICES = [
 ];
 
 const STEPS = [
-  ["Tell me what you need", "Use the form below. A few lines about your business and what's slowing you down is enough."],
-  ["We talk it through", "I reply personally and we get on a call to look at your account and agree on what to do first."],
-  ["I build it, or I teach you", "Some people want it done for them. Others want to learn. Most end up with a bit of both."],
+  [
+    "Tell me what you need",
+    "Use the form below. A few lines about your business and what's slowing you down is enough.",
+  ],
+  [
+    "We talk it through",
+    "I reply personally and we get on a call to look at your account and agree on what to do first.",
+  ],
+  [
+    "I build it, or I teach you",
+    "Some people want it done for them. Others want to learn. Most end up with a bit of both.",
+  ],
 ];
 
 type Status = "idle" | "sending" | "sent" | "error";
@@ -171,8 +180,8 @@ function Home() {
               <p className="gc-label">Featured build</p>
               <h2>An AI receptionist that answers when you can&apos;t</h2>
               <p className="gc-body">
-                Missed calls and slow replies cost small businesses jobs. An AI receptionist picks up
-                when you can&apos;t. I can build it for you, or build it with you in a coaching
+                Missed calls and slow replies cost small businesses jobs. An AI receptionist picks
+                up when you can&apos;t. I can build it for you, or build it with you in a coaching
                 session.
               </p>
               <a className="gc-btn gc-btn-lime" href="#contact">
@@ -227,7 +236,9 @@ function Home() {
                 loading="lazy"
                 alt="The photo upload page: the customer picks a service area, then takes or uploads photos"
               />
-              <figcaption>The photo upload page customers see after they request an estimate.</figcaption>
+              <figcaption>
+                The photo upload page customers see after they request an estimate.
+              </figcaption>
             </figure>
             <div className="gc-case">
               <div>
@@ -250,8 +261,11 @@ function Home() {
               <div>
                 <h3>What changed</h3>
                 <p>
-                  The owner no longer chases photos before quoting. Getting a lead, sending an
-                  estimate and closing the job takes less back-and-forth.
+                  The owner no longer has to chase down photos before being able to provide an
+                  estimate. Getting a lead, sending an estimate and closing the job takes less
+                  back-and-forth. The Photo Upload app saves ~45 minutes per new customer, and
+                  reduces the amount of time it takes to provide an estimate down to only 15
+                  minutes.
                 </p>
               </div>
             </div>
@@ -280,12 +294,12 @@ function Home() {
             <p className="gc-body">
               I started using HighLevel more than eight years ago and I run my own agency on it.
               I&apos;m a HighLevel Certified Admin, and over those years I&apos;ve built workflows,
-              funnels, websites and AI agents for small businesses that need more leads answered
-              and less work done by hand.
+              funnels, websites and AI agents for small businesses that need more leads answered and
+              less work done by hand.
             </p>
             <p className="gc-body">
-              I also love to teach. If you want to understand your own account well enough to
-              change it without calling someone, that&apos;s the part of this work I enjoy most.
+              I also love to teach. If you want to understand your own account well enough to change
+              it without calling someone, that&apos;s the part of this work I enjoy most.
             </p>
           </div>
         </section>
@@ -328,7 +342,11 @@ function Home() {
                   <textarea id="c-message" name="message" rows={5} required />
                 </label>
                 <div className="gc-full">
-                  <button className="gc-btn gc-btn-lime" type="submit" disabled={status === "sending"}>
+                  <button
+                    className="gc-btn gc-btn-lime"
+                    type="submit"
+                    disabled={status === "sending"}
+                  >
                     {status === "sending" ? "Sending…" : "Send message"}
                   </button>
                   {status === "error" && (
