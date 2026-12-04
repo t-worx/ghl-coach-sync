@@ -661,3 +661,8 @@
     font-size: 1.35rem;
   }
 }
+
+/* space between consecutive body paragraphs */
+.gc-body + .gc-body {
+  margin-top: 1.1rem;
+}

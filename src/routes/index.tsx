@@ -135,8 +135,8 @@ function Home() {
               <h1>Get HighLevel set up right, then learn to run it yourself.</h1>
               <p className="gc-sub">
                 I&apos;m Tracy. I build HighLevel systems for small businesses and agencies, and I
-                teach owners how to use them. Workflows, funnels, websites and AI receptionists,
-                done for you or built alongside you.
+                teach owners how to use them. Workflows, funnels, websites, voice and chat
+                AI, AI integrations, and more, done for you or built alongside you.
               </p>
               <div className="gc-cta-row">
                 <a className="gc-btn gc-btn-white" href="#contact">
