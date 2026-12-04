@@ -581,3 +581,23 @@
   }
 }
 /* sync check */
+
+/* card hovers */
+.gc-card,
+.gc-steps li,
+.gc-feature-list li {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+@media (hover: hover) {
+  .gc-card:hover,
+  .gc-steps li:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 34px rgba(30, 30, 46, 0.12);
+  }
+  .gc-feature-list li:hover {
+    transform: translateX(4px);
+    background: rgba(255, 255, 255, 0.11);
+    border-color: rgba(255, 255, 255, 0.24);
+    border-left-color: var(--lime);
+  }
+}
