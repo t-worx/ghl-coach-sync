@@ -312,9 +312,9 @@ function Home() {
             <h2>I&apos;ve been building in HighLevel since its early days</h2>
             <p className="gc-body">
               I started using HighLevel more than eight years ago and I run my own agency on it.
-              I&apos;m a HighLevel Certified Admin, and over those years I&apos;ve built workflows,
-              funnels, websites and AI agents for small businesses that need more leads answered and
-              less work done by hand.
+              I&apos;m a HighLevel Certified Admin, and over those years I&apos;ve built complete
+              SaaS systems, workflows, funnels, websites, AI agents, and more for small businesses
+              that need more leads answered and less work done by hand.
             </p>
             <p className="gc-body">
               I also love to teach. If you want to understand your own account well enough to change
