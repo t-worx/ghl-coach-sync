@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState, type FormEvent } from "react";
 
+import logo from "../assets/ghl-coach-logo.svg";
 import uploadApp from "../assets/photo-upload-app.webp";
 const photo =
   "https://vibe.filesafe.space/1796395926872753334/attachments/a98758e8-0447-4506-8cb8-578e348d45fc.webp";
@@ -33,7 +34,7 @@ export const Route = createFileRoute("/")({
 const SERVICES = [
   {
     title: "Done-for-you builds",
-    lead: "Tell me what the business needs and I build it in your HighLevel account.",
+    lead: "Tell me what the business needs and I build it in your HighLevel account. I take on a limited number of builds each month.",
     items: [
       "Workflows and automations",
       "Funnels and websites",
@@ -103,8 +104,8 @@ function Home() {
     <div className="gc">
       <header className="gc-nav">
         <div className="gc-wrap gc-nav-row">
-          <a className="gc-brand" href="#top">
-            The GHL Coach
+          <a className="gc-brand" href="#top" aria-label="The GHL Coach, home">
+            <img src={logo} width={3345} height={501} alt="The GHL Coach" />
           </a>
           <nav className="gc-links" aria-label="Main">
             <a href="#services">Services</a>
@@ -309,7 +310,10 @@ function Home() {
           <div className="gc-wrap gc-narrow">
             <p className="gc-label">Work with me</p>
             <h2>Tell me what you need</h2>
-            <p className="gc-body">I read every message myself and reply personally.</p>
+            <p className="gc-body">
+              I read every message myself and reply personally. I take on a limited number of
+              builds each month, so the sooner you get in touch, the sooner I can fit you in.
+            </p>
 
             {status === "sent" ? (
               <p className="gc-done" role="status">
@@ -364,7 +368,7 @@ function Home() {
 
       <footer className="gc-footer">
         <div className="gc-wrap">
-          <b>The GHL Coach</b>
+          <img className="gc-footer-logo" src={logo} width={3345} height={501} loading="lazy" alt="The GHL Coach" />
           <p>
             The GHL Coach is an independent business run by Tracy. It is not owned or operated by
             HighLevel. I&apos;m a HighLevel affiliate and earn a commission if you sign up through

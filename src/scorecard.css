@@ -1,19 +1,19 @@
 /* Plan Picker Scorecard styles. Everything is scoped under .pp so it cannot clash with the rest of the app. */
 .pp {
-  --purple: #6c5ce7;
-  --purple-dark: #5546d6;
-  --plum: #4a0e4e;
-  --teal: #00cec9;
-  --teal-deep: #00918d;
-  --lime: #00b894;
-  --lime-dark: #00a383;
-  --lime-tint: #dff5ee;
+  --purple: #1d6fe0;
+  --purple-dark: #1558b8;
+  --plum: #0b1f4b;
+  --teal: #2896fb;
+  --teal-deep: #1560c0;
+  --lime: #17d94b;
+  --lime-dark: #12bd40;
+  --lime-tint: #e3f9e9;
   --ink: #1e1e2e;
   --muted: #5d6072;
   --bg: #f4f6f9;
   --card: #ffffff;
   --line: #dfe3ea;
-  --tint: #f1efff;
+  --tint: #e9f3ff;
   --soft: #f3f4f7;
   --display: "Poppins", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -104,7 +104,7 @@
   background: var(--lime);
   color: var(--ink);
   font-size: 1.05rem;
-  box-shadow: 0 10px 24px rgba(0, 184, 148, 0.3);
+  box-shadow: 0 10px 24px rgba(23, 217, 75, 0.3);
 }
 .pp .btn-cta:hover {
   background: var(--lime-dark);

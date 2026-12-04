@@ -1,15 +1,15 @@
 /* The GHL Coach home page. Everything is scoped under .gc so it cannot clash with the rest of the app. */
 .gc {
-  --purple: #6c5ce7;
-  --plum: #4a0e4e;
-  --teal: #00cec9;
-  --lime: #00b894;
-  --lime-dark: #00a383;
+  --purple: #1d6fe0;
+  --plum: #0b1f4b;
+  --teal: #2896fb;
+  --lime: #17d94b;
+  --lime-dark: #12bd40;
   --ink: #1e1e2e;
   --muted: #5d6072;
   --bg: #f4f6f9;
   --line: #dfe3ea;
-  --tint: #f1efff;
+  --tint: #e9f3ff;
   --display: "Poppins", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   min-height: 100vh;
@@ -113,7 +113,7 @@
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(74, 14, 78, 0.96);
+  background: rgba(0, 0, 0, 0.96);
   backdrop-filter: blur(8px);
   color: #fff;
 }
@@ -522,7 +522,7 @@
   margin-top: 0.8rem;
 }
 .gc-done {
-  background: #dff5ee;
+  background: #e3f9e9;
   border: 1px solid var(--lime);
   border-radius: 14px;
   padding: 1.2rem 1.4rem;
@@ -552,5 +552,31 @@
 @media (prefers-reduced-motion: reduce) {
   .gc * {
     transition: none !important;
+  }
+}
+
+/* logo */
+.gc .gc-brand {
+  display: flex;
+  align-items: center;
+  flex: none;
+}
+.gc .gc-brand img {
+  display: block;
+  height: 38px;
+  width: auto;
+}
+.gc-footer {
+  background: #000;
+}
+.gc-footer-logo {
+  display: block;
+  height: 44px;
+  width: auto;
+  margin: 0 auto;
+}
+@media (max-width: 420px) {
+  .gc .gc-brand img {
+    height: 30px;
   }
 }
