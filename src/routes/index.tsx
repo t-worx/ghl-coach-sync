@@ -153,9 +153,8 @@ function Home() {
         <section className="gc-strip" aria-label="At a glance">
           <div className="gc-wrap gc-strip-row">
             <span>8+ years building in HighLevel</span>
-            <span>HighLevel Certified Admin</span>
+            <span>HighLevel Partner &amp; Certified Admin</span>
             <span>Small businesses and agencies</span>
-            <span>Based in Boca Raton, Florida</span>
           </div>
         </section>
 
