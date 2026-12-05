@@ -135,8 +135,8 @@ function Home() {
               <h1>Get HighLevel set up right, then learn to run it yourself.</h1>
               <p className="gc-sub">
                 I&apos;m Tracy. I build HighLevel systems for small businesses and agencies, and I
-                teach owners how to use them. Workflows, funnels, websites, voice and chat
-                AI, AI integrations, and more, done for you or built alongside you.
+                teach owners how to use them. Workflows, funnels, websites, voice and chat AI, AI
+                integrations, and more, done for you or built alongside you.
               </p>
               <div className="gc-cta-row">
                 <a className="gc-btn gc-btn-white" href="#contact">
@@ -161,7 +161,7 @@ function Home() {
         <section className="gc-section" id="services">
           <div className="gc-wrap">
             <p className="gc-label">Services</p>
-            <h2>Two ways to work with me</h2>
+            <h2>Three ways to work with me</h2>
             <div className="gc-cards">
               {SERVICES.map((s) => (
                 <article className="gc-card" key={s.title}>
@@ -174,6 +174,36 @@ function Home() {
                   </ul>
                 </article>
               ))}
+              <article className="gc-card gc-card-start">
+                <h3>Start HighLevel with me</h3>
+                <p>
+                  New to HighLevel? Sign up through my link and get these bonuses from me, at no
+                  extra cost.
+                </p>
+                <ul>
+                  <li>AI Receptionist Prompt Pack</li>
+                  <li>Complete Setup Checklist</li>
+                  <li>A 1:1 setup call with me (first 20 signups only)</li>
+                  <li>Weekly office hours</li>
+                  <li>Extra bonuses on the Unlimited and Founder plans</li>
+                </ul>
+                <div className="gc-card-cta">
+                  <a className="gc-btn gc-btn-lime" href="/scorecard">
+                    Find your plan and bonuses →
+                  </a>
+                  <a
+                    className="gc-card-link"
+                    href="https://www.gohighlevel.com/?fp_ref=gvibx"
+                    target="_blank"
+                    rel="noopener sponsored"
+                  >
+                    Or sign up with my link now
+                  </a>
+                  <small>
+                    Affiliate link: I earn a commission if you sign up, at no extra cost to you.
+                  </small>
+                </div>
+              </article>
             </div>
           </div>
         </section>
